@@ -1,5 +1,6 @@
 id: B-451
 agent: a-bc66729f2ceae767
-action: beat
+action: handoff
 lease_until: 2026-12-16T03:56:57Z
 attempt: 2
+branch: agent/B-451/a-bc66729f2ceae767
