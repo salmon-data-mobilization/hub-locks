@@ -1,5 +1,6 @@
 id: B-450
 agent: a-23e6ed3a0285cefb
-action: beat
+action: handoff
 lease_until: 2026-12-16T03:37:20Z
 attempt: 2
+branch: agent/B-450/a-23e6ed3a0285cefb
