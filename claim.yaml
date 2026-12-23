@@ -1,5 +1,6 @@
 id: B-438
 agent: a-5f2711ecd94ff1e5
-action: claim
+action: handoff
 lease_until: 2026-12-23T07:47:53Z
 attempt: 1
+branch: agent/B-438/a-5f2711ecd94ff1e5
